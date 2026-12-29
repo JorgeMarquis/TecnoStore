@@ -1,29 +1,54 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TecnoStore</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TecnoStore: descubre tecnología para tu día a día.">
+  <title>TecnoStore | Tecnología que inspira</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-
-    <header>
-        <h1>Bienvenido a TecnoStore</h1>
-        <p>Tu tienda de tecnología favorita</p>
-    </header>
-
-    <main>
-        <h2>Productos tecnológicos</h2>
-        <p>Encuentra laptops, celulares y accesorios.</p>
-        <button onclick="mostrarMensaje()">Conocer más</button>
-        <p id="mensaje"></p>
-    </main>
-
-    <footer>
-        <p>© 2026 TecnoStore - Todos los derechos reservados</p>
-    </footer>
-
-    <script src="script.js"></script>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio"><span class="brand-mark">T<span>●</span></span> Tecno<span>Store</span></a>
+      <div class="nav-links"><a href="#inicio">Inicio</a><a href="#productos">Productos</a><a href="#beneficios">Ventajas</a><a href="#contacto">Contacto</a></div>
+      <a class="nav-cta" href="#productos">Ver catálogo <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="pulse"></span> TU ESPACIO TECNOLÓGICO</span>
+          <h1>La tecnología que <em>mueve tu mundo.</em></h1>
+          <p>Explora dispositivos, accesorios e ideas que hacen cada día más conectado. Todo en un solo lugar.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#productos">Explorar productos <span aria-hidden="true">→</span></a><a class="btn btn-ghost" href="#beneficios">Conócenos</a></div>
+          <div class="hero-note"><span>✦</span> Descubre · Compara · Inspírate</div>
+        </div>
+        <div class="hero-visual" aria-label="Ilustración decorativa de tecnología">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="device laptop"><div class="laptop-screen"><div class="screen-glow"></div><div class="screen-symbol">T<span>●</span></div></div><div class="laptop-base"></div></div>
+          <div class="device phone"><div class="phone-camera"></div><div class="phone-content"><span>TECNO</span><strong>STORE</strong><small>THE FUTURE IS HERE</small></div></div>
+          <div class="floating-tag tag-one">✦ Innovación</div><div class="floating-tag tag-two">⚡ Conectividad</div>
+        </div>
+      </div>
+    </section>
+    <section class="strip"><div class="container strip-inner"><span>✧ DISEÑO MODERNO</span><span>✧ TECNOLOGÍA PARA TODOS</span><span>✧ EXPLORA SIN LÍMITES</span></div></section>
+    <section class="catalog section container" id="productos">
+      <div class="section-top"><div><span class="kicker">NUESTRO CATÁLOGO</span><h2>Encuentra tu próxima <span>inspiración.</span></h2><p>Una selección de categorías para descubrir lo que más te gusta.</p></div><span class="section-index">01 / PRODUCTOS</span></div>
+      <div class="catalog-tools"><label class="search-box"><span aria-hidden="true">⌕</span><span class="sr-only">Buscar productos</span><input id="busqueda" type="search" placeholder="Buscar una categoría..."></label><div class="filters" aria-label="Filtrar categorías"><button class="filter active" type="button" data-filter="todos" aria-pressed="true">Todos</button><button class="filter" type="button" data-filter="computacion" aria-pressed="false">Computación</button><button class="filter" type="button" data-filter="moviles" aria-pressed="false">Móviles</button><button class="filter" type="button" data-filter="accesorios" aria-pressed="false">Accesorios</button></div></div>
+      <div class="cards" id="catalogo">
+        <article class="card" data-category="computacion" data-name="laptops computadoras"><div class="card-art art-laptop"><span class="card-number">01 / 03</span><div class="mini-laptop"><div class="mini-screen"><span>✦</span></div><div class="mini-base"></div></div></div><div class="card-body"><span class="card-label">COMPUTACIÓN</span><h3>Laptops & PCs</h3><p>Potencia y versatilidad para estudiar, crear y trabajar.</p><button class="card-link" type="button" data-info="Laptops & PCs">Descubrir categoría <span>↗</span></button></div></article>
+        <article class="card" data-category="moviles" data-name="smartphones celulares teléfonos móviles"><div class="card-art art-phone"><span class="card-number">02 / 03</span><div class="mini-phone"><div class="mini-notch"></div><span>✺</span></div></div><div class="card-body"><span class="card-label">MÓVILES</span><h3>Smartphones</h3><p>Conexión, creatividad y estilo en la palma de tu mano.</p><button class="card-link" type="button" data-info="Smartphones">Descubrir categoría <span>↗</span></button></div></article>
+        <article class="card" data-category="accesorios" data-name="audífonos auriculares accesorios sonido"><div class="card-art art-audio"><span class="card-number">03 / 03</span><div class="headphones"><div class="headband"></div><div class="ear ear-left"></div><div class="ear ear-right"></div></div></div><div class="card-body"><span class="card-label">ACCESORIOS</span><h3>Audio & Más</h3><p>Pequeños detalles que transforman tu experiencia digital.</p><button class="card-link" type="button" data-info="Audio & Más">Descubrir categoría <span>↗</span></button></div></article>
+      </div>
+      <p id="sin-resultados" class="empty" hidden>No encontramos categorías con ese nombre.</p>
+    </section>
+    <section class="benefits section" id="beneficios"><div class="container"><div class="section-top"><div><span class="kicker">¿POR QUÉ TECNOSTORE?</span><h2>Una experiencia <span>diferente.</span></h2></div><span class="section-index">02 / VENTAJAS</span></div><div class="benefit-grid"><div class="benefit"><span class="benefit-icon">◇</span><h3>Explora fácilmente</h3><p>Encuentra categorías tecnológicas con una navegación sencilla.</p></div><div class="benefit"><span class="benefit-icon">✳</span><h3>Diseño pensado para ti</h3><p>Una experiencia cómoda tanto en ordenador como en móvil.</p></div><div class="benefit"><span class="benefit-icon">↗</span><h3>Siempre conectado</h3><p>Un espacio digital para descubrir nuevas posibilidades.</p></div></div></div></section>
+    <section class="contact-section container" id="contacto"><div class="contact-box"><div><span class="kicker">SIGUE EXPLORANDO</span><h2>Tu próxima idea empieza <em>aquí.</em></h2><p>TecnoStore es una demostración web de tecnología e innovación.</p></div><a class="btn btn-light" href="#inicio">Volver al inicio ↑</a></div></section>
+  </main>
+  <footer><div class="container footer-inner"><span class="footer-brand">Tecno<span>Store</span></span><span>© 2026 TecnoStore · Proyecto demostrativo</span><a href="https://github.com/JorgeMarquis/TecnoStore" target="_blank" rel="noopener noreferrer">Ver en GitHub ↗</a></div></footer>
+  <dialog id="detalle"><button type="button" id="cerrar" class="dialog-close" aria-label="Cerrar">×</button><span class="kicker">EXPLORA TECNOSTORE</span><h2 id="detalle-titulo"></h2><p>Esta categoría forma parte del catálogo de demostración de TecnoStore. Próximamente podrás encontrar más novedades aquí.</p><button type="button" class="btn btn-primary" id="aceptar">Entendido</button></dialog>
 </body>
 </html>
