@@ -1,0 +1,50 @@
+name: Validar y publicar TecnoStore
+
+on:
+  push:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  validar-y-publicar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar codigo
+        uses: actions/checkout@v4
+
+      - name: Validar archivos
+        run: |
+          test -f index.html
+          test -f styles.css
+          test -f script.js
+          test -f .env.example
+          echo "Validacion correcta"
+
+      - name: Preparar pagina web
+        run: |
+          mkdir -p _site
+          cp index.html styles.css script.js _site/
+          echo "Build completado"
+
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Preparar archivos para publicar
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ./_site
+
+      - name: Publicar pagina web
+        uses: actions/deploy-pages@v4
