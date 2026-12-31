@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="TecnoStore: descubre tecnología para tu día a día.">
   <title>TecnoStore | Tecnología que inspira</title>
-  <link rel="stylesheet" href="./styles.css?v=4">
+  <link rel="stylesheet" href="./styles.css?v=5">
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -155,30 +155,30 @@
           <p>Envía tu consulta desde la web y se dirigirá a <strong>marquisjorge20@hotmail.com</strong>.</p>
         </div>
 
-        <form id="contact-form" action="https://formsubmit.co/marquisjorge20@hotmail.com" method="POST" class="contact-form">
-          <input type="hidden" name="_subject" value="Nuevo mensaje desde TecnoStore">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+          <input type="hidden" name="access_key" value="TU_ACCESS_KEY_AQUI">
+          <input type="hidden" name="subject" value="Nuevo mensaje desde TecnoStore">
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
 
           <div class="form-row">
             <label for="nombre">
               Nombre completo *
-              <input id="nombre" type="text" name="nombre" required placeholder="Ej. Jorge Quispe">
+              <input id="nombre" type="text" name="nombre" required placeholder="Ej. Camila Mendoza">
             </label>
             <label for="correo">
               Correo electrónico *
-              <input id="correo" type="email" name="correo" required placeholder="ejemplo@correo.com">
+              <input id="correo" type="email" name="correo" required placeholder="camila.mendoza.test@gmail.com">
             </label>
           </div>
 
           <div class="form-row">
             <label for="telefono">
               Teléfono (opcional)
-              <input id="telefono" type="tel" name="telefono" placeholder="Ej. 999 888 777">
+              <input id="telefono" type="tel" name="telefono" placeholder="Ej. 945 312 678">
             </label>
             <label for="asunto">
               Asunto
-              <input id="asunto" type="text" name="asunto" placeholder="Consulta sobre productos">
+              <input id="asunto" type="text" name="asunto" placeholder="Disponibilidad de laptops y audífonos">
             </label>
           </div>
 
