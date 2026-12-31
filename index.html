@@ -6,7 +6,7 @@
   <meta name="description" content="TecnoStore: descubre tecnología para tu día a día.">
   <title>TecnoStore | Tecnología que inspira</title>
   <link rel="stylesheet" href="./styles.css?v=5">
-  <script src="script.js" defer></script>
+  <script src="./script.js?v=5" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -155,11 +155,9 @@
           <p>Envía tu consulta desde la web y se dirigirá a <strong>marquisjorge20@hotmail.com</strong>.</p>
         </div>
 
-        <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="contact-form">
-          <!-- Pega aquí tu UUID real de Web3Forms (xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx) -->
-          <input type="hidden" name="access_key" value="TU-UUID-REAL-AQUI">
-          <input type="hidden" name="subject" value="Nuevo mensaje desde TecnoStore">
-          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+        <form id="contact-form" action="https://formspree.io/f/TU_ID_FORM" method="POST" class="contact-form">
+          <input type="hidden" name="_subject" value="Nuevo mensaje desde TecnoStore">
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
 
           <div class="form-row">
             <label for="nombre">
