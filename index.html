@@ -156,29 +156,30 @@
         </div>
 
         <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="contact-form">
-          <input type="hidden" name="access_key" value="TU_ACCESS_KEY_AQUI">
+          <!-- Pega aquí tu UUID real de Web3Forms (xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx) -->
+          <input type="hidden" name="access_key" value="TU-UUID-REAL-AQUI">
           <input type="hidden" name="subject" value="Nuevo mensaje desde TecnoStore">
           <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
 
           <div class="form-row">
             <label for="nombre">
               Nombre completo *
-              <input id="nombre" type="text" name="nombre" required placeholder="Ej. Camila Mendoza">
+              <input id="nombre" type="text" name="nombre" required placeholder="Ej. Valeria Paredes">
             </label>
             <label for="correo">
               Correo electrónico *
-              <input id="correo" type="email" name="correo" required placeholder="camila.mendoza.test@gmail.com">
+              <input id="correo" type="email" name="correo" required placeholder="valeria.paredes.demo@gmail.com">
             </label>
           </div>
 
           <div class="form-row">
             <label for="telefono">
               Teléfono (opcional)
-              <input id="telefono" type="tel" name="telefono" placeholder="Ej. 945 312 678">
+              <input id="telefono" type="tel" name="telefono" placeholder="Ej. 981 402 519">
             </label>
             <label for="asunto">
               Asunto
-              <input id="asunto" type="text" name="asunto" placeholder="Disponibilidad de laptops y audífonos">
+              <input id="asunto" type="text" name="asunto" placeholder="Cotización de smartphones para oficina">
             </label>
           </div>
 
